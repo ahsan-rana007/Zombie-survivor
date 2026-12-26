@@ -1,0 +1,5 @@
+Note
+
+• GUI Animator for Unity UI 1.0.0 or higher does not require "GSuiEditor" script in Editor folder any more.
+
+• Users who upgraded from previous version, please delete "GSuiEditor" script in "Scripts/Editor" folder.
