@@ -1,0 +1,14 @@
+Inapp id
+
+com.gc.bubble.shooter.bunny.deluxe.one
+com.gc.bubble.shooter.bunny.deluxe.two 
+com.gc.bubble.shooter.bunny.deluxe.three
+com.gc.bubble.shooter.bunny.deluxe.four 
+
+
+Game PKG name
+com.gc.bubble.shooter.bunny.deluxe
+
+key
+
+MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAks/TeYX362PMOzgQxiqwIE4EbYlHQe7Qh183d3h4FcXPaX3yVraMPAWruino+P60TVkwT8Dvg65vCHRTUymSjKO9Zm9TcBT2M6OpeLbrdBH7T/tftfZasVPMCGTeS3nzv1XGC12e4OS5hk7UuiGF67ixyvIjezcGfH+wxnilkEgbIKmAsbEnky6+JoEjIu92gBuiXy9H/iEe5jCWTF+aeuTfLbw3pJjCcF2Uv2ds4eXlqXJ6yBGvv9YQAMlPQ24/llpsNwr1qwW/dbu4hCLqpVqvBFIU38UHDyTJaALYiLYOHGR+Fd984kOzrJemCxQhO+pM5mh70V71XwjBqI9+3QIDAQAB
