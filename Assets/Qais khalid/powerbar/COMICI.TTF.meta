@@ -1,0 +1,24 @@
+fileFormatVersion: 2
+guid: ca9ee560f73bea34abe748b24b807b57
+timeCreated: 1503478729
+licenseType: Pro
+TrueTypeFontImporter:
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontName: Comic Sans MS
+  fontNames:
+  - Comic Sans MS
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 2fa49093ae1d9694c86544981dcb7ee1, type: 3}
+  - {fileID: 12800000, guid: c4944248bd936d443b254c4c759eca13, type: 3}
+  - {fileID: 12800000, guid: 93beddda0df604d48895468b82013606, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
