@@ -1,5 +1,7 @@
 # Zombie Survivor (Zombie Survival Shooter)
 
+▶️ **[Play the WebGL demo](https://ahsan-rana007.github.io/Zombie-survivor/)**
+
 A first-person zombie survival shooter built in Unity (product name "Zombie Survival Shooter"). Players fight through zombie-infested city levels and missions, managing weapons, ammunition and health while waves of zombies attack.
 
 ## Gameplay / Features
